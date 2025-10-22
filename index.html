@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dawit Tefera | Senior Frontend Engineer</title>
+    <meta name="description" content="The personal portfolio of Dawit Tefera, a Senior Frontend Engineer crafting futuristic, user-centric web experiences with cutting-edge technology." />
+    <meta name="author" content="Dawit Tefera" />
+    <meta name="keywords" content="Dawit Tefera, portfolio, frontend, developer, engineer, react, typescript, gemini api, web developer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'primary-dark': '#0a0a0a',
+              'secondary-dark': '#1a1a1a',
+              'accent-cyan': '#00ffff',
+              'accent-magenta': '#ff00ff',
+              'primary-light': '#f5f5f5',
+              'secondary-light': '#ffffff',
+            },
+            animation: {
+              'text-gradient': 'text-gradient 1.5s linear infinite',
+              'background-shine': 'background-shine 2s linear infinite',
+              'pulse-glow': 'pulse-glow 2s infinite ease-in-out'
+            },
+            keyframes: {
+              'text-gradient': {
+                'to': {
+                  'backgroundPosition': '200% center',
+                },
+              },
+              'background-shine': {
+                'from': {
+                  'backgroundPosition': '0 0',
+                },
+                'to': {
+                  'backgroundPosition': '-200% 0',
+                },
+              },
+              'pulse-glow': {
+                '0%, 100%': { 'box-shadow': '0 0 2px #00ffff' },
+                '50%': { 'box-shadow': '0 0 10px #00ffff, 0 0 15px #ff00ff' },
+              }
+            },
+          },
+        },
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^11.3.19"
+  }
+}
+</script>
+</head>
+<body class="bg-primary-light dark:bg-primary-dark">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
